@@ -14,7 +14,7 @@
 
 Mega Beedrill is one of the least-used and lowest-win-rate megas because it is so frail. Tubby Toucan went **11-0 through Master Ball** with this team and peaked at **64th in Champion tier**. Cybertron took it to Champion tier too. Beedrill (209 Spe) is one of the fastest Pokemon in the format. It has **String Shot** (−2 Spe), Poison Jab to OHKO Fairies like Mega Floette and Sylveon, and one of the strongest U-turns in the game. The centrepiece combo is **String Shot + speedy Rhyperior**. With 25 Spe (85), Rhyperior outspeeds Jolly max-speed Garchomp after String Shot, so it can Ice Punch Garchomp or Rock Slide Mega Charizard Y before they move.
 
-It looks like a Trick Room team, and it is one, but Trick Room usually goes up in the **mid game**, not turn 1. Early on, Beedrill, fast Armarouge (Weak Armor, Wide Guard) and Rhyperior get quick KOs or chip. Then Calm Indeedee-F (no Protect, not min speed, SpD-leaning) sets Trick Room. After that, Torkoal (0 Spe IV, Earth Power instead of Heat Wave to hit Fire types) and Rhyperior sweep. If the opponent stalls out Trick Room, Beedrill can come back late to clean up. Beedrill's 12 Def is set to survive Choice Scarf Adamant max-Atk Garchomp Earthquake. Annihilape's 6 Spe speed-creeps the 112–115 Gholdengo and Archaludon. It patches sand (Tyranitar / Excadrill), multiple-Intimidate teams and slow setup like Milotic.
+It looks like a Trick Room team, and it is one, but Trick Room usually goes up in the **mid game**, not turn 1. Early on, Beedrill, fast Armarouge (Weak Armor, Wide Guard) and Rhyperior get quick KOs or chip. Then Calm Indeedee-F (no Protect, not min speed, SpD-leaning) sets Trick Room. After that, Torkoal (Quiet, 0 Spe points, Earth Power instead of Heat Wave to hit Fire types) and Rhyperior sweep. If the opponent stalls out Trick Room, Beedrill can come back late to clean up. Beedrill's 12 Def is set to survive Choice Scarf Adamant max-Atk Garchomp Earthquake. Annihilape's 6 Spe speed-creeps the 112–115 Gholdengo and Archaludon. It patches sand (Tyranitar / Excadrill), multiple-Intimidate teams and slow setup like Milotic.
 
 Modes: Beedrill + Armarouge lead with Indeedee and Rhyperior or Torkoal in the back (U-turn into Indeedee, Psychic Terrain Expanding Force, Trick Room later). Beedrill + Rhyperior into Garchomp / Charizard teams, sometimes skipping Trick Room entirely. Annihilape + Indeedee with no Beedrill against sand, Steels or teams faster than Beedrill. Indeedee + Armarouge for Helping Hand Expanding Force. Leading wrong can lose in a turn or two. Either apply immediate pressure or have a safe route to Trick Room. Problems are Choice Scarf users, bulky Waters (Milotic, Mega Blastoise / Swampert, Politoed, Primarina) because the team has no Grass or Electric damage, opposing Wide Guard into Expanding Force, Dark types into Armarouge, and Imprison Trick Room.
 
@@ -72,13 +72,13 @@ Specially bulky (23 HP / 24 SpD) because Bulk Up covers the physical side. Adama
 | Def | 140 | 0 | 160 |
 | SpA | 85 | 25 | 143 |
 | SpD | 70 | 9 | 99 |
-| Spe | 20 | 0 | 22 (0 IV) |
+| Spe | 20 | 0 | 36 |
 
 **Moves:** Eruption · Weather Ball · Earth Power · Protect
 
 **Role:** Trick Room Eruption sweeper
 
-Max HP, 25 SpA (for the extra stat point), 0 Spe IV, Quiet, so it is 22 Spe under Trick Room. Earth Power replaces Heat Wave so it can hit opposing Fire types like Incineroar. Weather Ball / Eruption in its own sun. It struggles against opposing weather setters and Water types, since there is no Grass coverage on the team.
+Max HP, 25 SpA (for the extra stat point), 0 Spe points and Quiet, so it sits at 36 Spe for Trick Room. Earth Power replaces Heat Wave so it can hit opposing Fire types like Incineroar. Weather Ball / Eruption in its own sun. It struggles against opposing weather setters and Water types, since there is no Grass coverage on the team.
 
 ### Indeedee-F @ Sitrus Berry
 
@@ -88,7 +88,7 @@ Max HP, 25 SpA (for the extra stat point), 0 Spe IV, Quiet, so it is 22 Spe unde
 | Stat | Base | Points | Final |
 |------|------|--------|-------|
 | HP | 70 | 32 | 177 |
-| Atk | 55 | 0 | 54 (0 IV) |
+| Atk | 55 | 0 | 67 |
 | Def | 65 | 25 | 110 |
 | SpA | 95 | 0 | 115 |
 | SpD | 105 | 9 | 147 |
@@ -108,7 +108,7 @@ No Protect: Psychic, Follow Me, Helping Hand, Trick Room. Calm (+SpD) and not mi
 | Stat | Base | Points | Final |
 |------|------|--------|-------|
 | HP | 85 | 0 | 160 |
-| Atk | 60 | 0 | 58 (0 IV) |
+| Atk | 60 | 0 | 72 |
 | Def | 100 | 1 | 121 |
 | SpA | 125 | 32 | 177 |
 | SpD | 80 | 1 | 101 |

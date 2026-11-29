@@ -30,7 +30,7 @@ Speed notes: Espathra outspeeds Hisuian Arcanine before any boost, and after one
 | Stat | Base | Points | Final |
 |------|------|--------|-------|
 | HP | 60 | 2 | 137 |
-| Atk | 67 | 0 | 64 |
+| Atk | 67 | 0 | 78 |
 | Def | 85 | 0 | 105 |
 | SpA | 77 | 32 | 141 |
 | SpD | 75 | 0 | 95 |
