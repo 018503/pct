@@ -1,5 +1,16 @@
 # Log
 
+## [2026-11-29] ingest | 7 new teams (3 CybertronVGC, 4 James Baek)
+
+Ingested every in-scope video since the last run whose pokepaste was not yet in the wiki (all Reg MC, all had transcripts):
+
+- **CybertronVGC**: Spy Anya's TeraSquare Offline winner, Calm Mind Mega Floette + Mega Salamence with triple Fake Out (ZouDrgWyNY4). This is the bulkier original, with 22 Def / 2 Spe Floette and Jolly Basculegion. Fede's version (BSS4HQPN8B) was already in from the roundup, so both are kept. Emanuele Briganti's world #1 ladder Mega Gengar Perish Trap with Snorlax, fast Scrafty and Eject Button Rillaboom (7h8TDy3Lfuc). Tubby Toucan's 11-0 Champion tier Mega Beedrill String Shot + Trick Room with speedy Rhyperior (bRpIj_mTYSQ).
+- **James Baek**: takoyaki's Top 256 Seed Sower Arboliva + Mega Raichu X terrain Trick Room (UleVPHoyxJ8). ManuelBarea98's Global Challenge II Mega Scrafty + Mega Charizard Y Tailwind with Aegislash (BxdfnOi9Geo). pikapatVGC's 19th-place Global Challenge Mega Altaria + Nasty Plot Gholdengo (iESL6KK6dq0). VGCJake's Mega Meganium + Mega Hawlucha Tailwind, recreated by James (YibfjnXXeD4).
+- Added 6 species/forms to the type table (Beedrill, Beedrill-Mega, Rhyperior, Arboliva, Hawlucha, Hawlucha-Mega). Added move types Cross Chop (Fighting) and Pollen Puff (Bug). King's Shield was already mapped. Added badge mappings for TeraSquare Offline, Global Challenge (iESL6KK6dq0) and Ranked Ladder (the other three ranked videos). The Scrafty and Meganium teams have no placement, so they show as Ladder.
+- Stat points validated at 66 for all 42 Pokemon. Base stats came from species.js or existing validated entries. Aegislash uses the existing 140/140 "Both" convention.
+- **0 IVs applied** on the Beedrill team: Torkoal 0 Spe IV (22 Spe, not 36), and Indeedee-F and Armarouge 0 Atk IV. Older Trick Room entries in the JSON and DuckDB (for example the other Torkoal sets at 36 Spe) were computed with 31 IVs and have not been corrected.
+- Data notes: James said the Arboliva team's Staraptor runs Reckless before mega, but the paste lists Intimidate, and the paste is used. The Meganium / Hawlucha paste lists the mega forms directly, so their abilities are Mega Sol / No Guard. The transcript's "Metagross"/"Magnezone" = Meganium and "Alakazam" = Hawlucha, corrected silently. The Altaria paste says Global Challenge II Top 32. The video title says 19th, and 19th is used.
+
 ## [2026-11-18] update | Taiwan PBL Camerupt page enriched from dedicated video
 
 - Rewrote the strategy for [Mega Camerupt + Mega Raichu Y](teams/reg-mc-taiwan-1st-camerupt-raichu-y-trick-room.md) using CybertronVGC's "Mega Camerupt is a VGC CHAMPION!" (9o-ieqeipVk). Added the lead modes, when to pick Camerupt vs Raichu (closed vs open team sheet), weaknesses, and per-Pokemon piloting notes. Cybertron took the team to Champion tier on ladder.

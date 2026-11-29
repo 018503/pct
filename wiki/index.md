@@ -287,6 +287,9 @@ Teams from multi-team roundup/analysis videos.
 | 16 | Mega Staraptor + Mega Tyranitar — Sand Balance (Gdansk 1st) | [javivarela56](https://x.com/javivarela56) | 1V4XVBR3Y6 | [link](teams/reg-mc-gdansk-1st-staraptor-tyranitar-sand.md) |
 | 17 | Mega Heracross — Skill Link Tailwind / Trick Room Offense (Top 100 Champion Tier) | [Jhin0213](https://x.com/Jhin0213) | P9S5X48KEN | [link](teams/reg-mc-top100-heracross-tailwind-trick-room.md) |
 | 18 | Mega Alakazam — Speed Swap + Future Sight Trick Room (Champion Tier) | [r/PokemonChampions](https://www.reddit.com/r/PokemonChampions/comments/1xcvbdn/future_sight_mega_alakazam_champion_tier_team/) | H829XTLP99 | [link](teams/reg-mc-champion-alakazam-speed-swap-trick-room.md) |
+| 19 | Mega Floette + Mega Salamence — Calm Mind Triple Fake Out (TeraSquare Offline 1st, Spy Anya) | [SPY_Anya11](https://x.com/SPY_Anya11) | 3NY791SDCM | [link](teams/reg-mc-terasquare-1st-floette-salamence-calm-mind.md) |
+| 20 | Mega Gengar + Snorlax + Scrafty — Perish Trap (Rank 1 Ladder, Emanuele Briganti) | [Lele_Briganti](https://x.com/Lele_Briganti) | 7DCN9BSNQK | [link](teams/reg-mc-rank1-ladder-gengar-snorlax-scrafty-perish-trap.md) |
+| 21 | Mega Beedrill — String Shot + Trick Room with Speedy Rhyperior (Champion Tier, 64th) | [tubby_toucan](https://x.com/tubby_toucan) | RW29SNEHR8 | [link](teams/reg-mc-champion-beedrill-string-shot-trick-room.md) |
 
 ## Regulation MC — CybertronVGC Roundup Teams
 
@@ -349,3 +352,7 @@ Source: [CybertronVGC — These are the best teams in Pokemon Champions (Reg MC)
 | 35 | Psych Up Empoleon + Mega Staraptor — Charm / Nasty Plot Setup | [JamesWBaek](https://x.com/JamesWBaek) | HBEYWXX4PB | [link](teams/reg-mc-empoleon-psych-up-staraptor-delphox.md) |
 | 36 | Mega Dragalge + Araquanid — Soak Toxic Stall | [JamesWBaek](https://x.com/JamesWBaek) | BD2EMJASSF | [link](teams/reg-mc-dragalge-araquanid-soak-toxic-stall.md) |
 | 37 | Aurorus + Mudsdale — Sash Gengar Hard Trick Room (Top 300 Global Challenge) | [poke_sasso](https://x.com/poke_sasso/status/2117249131823730862) | N/A | [link](teams/reg-mc-gc-top300-aurorus-mudsdale-trick-room.md) |
+| 38 | Arboliva + Mega Raichu X — Seed Sower Terrain Pulse Trick Room (Top 256 Ladder) | [8989takoyaki](https://x.com/8989takoyaki/status/2117897462572785798) | 9C0RSMPGDE | [link](teams/reg-mc-top256-arboliva-raichu-x-terrain-pulse-trick-room.md) |
+| 39 | Mega Scrafty + Mega Charizard Y — Whimsicott Tailwind Hyper Offense (Global Challenge II) | [ManuelBarea98](https://x.com/ManuelBarea98/status/2117705036327526750) | K6TA4CNWFQ | [link](teams/reg-mc-gc2-scrafty-charizard-y-tailwind-hyper-offense.md) |
+| 40 | Mega Altaria + Nasty Plot Gholdengo — Cloud Nine Tailwind Balance (19th Global Challenge) | [pikapatVGC](https://x.com/pikapatVGC/status/2117278235952038260) | 7PR2WE5XGH | [link](teams/reg-mc-gc2-19th-altaria-gholdengo-tailwind-balance.md) |
+| 41 | Mega Meganium + Mega Hawlucha — Tailwind Offense (VGCJake recreation) | [VGCJake](https://x.com/VGCJake/status/2117375062948876619) | N/A | [link](teams/reg-mc-meganium-hawlucha-tailwind-offense.md) |
